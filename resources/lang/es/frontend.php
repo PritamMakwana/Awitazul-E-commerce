@@ -1,0 +1,167 @@
+<?php
+
+
+return [
+    // menu
+    'home' => 'INICIO',
+    'categories' => 'CATEGORÍAS',
+    'contact' => 'CONTACTO',
+    'quiz' => 'Cuestionario',
+    'privacy_policy' => 'Política de privacidad',
+    'return_policy' => 'Política de devoluciones',
+
+    // footer
+    'loading_categories' => 'Cargando categorías...',
+    'about_heading' => 'Sobre Nosotros',
+    'about_p1' => 'Nuestro equipo ha desarrollado este sitio para satisfacer verdaderamente las necesidades de las personas cuando requieran agua dulce de altísima pureza y calidad.',
+    'about_p2' => 'Poseemos un elevado conocimiento, muchos años de experiencia, honradez y ética profesional. Por lo cual ofrecemos sistemas de filtración de agua, purificación de agua y repuestos con los más altos estándares de certificación que el mercado ofrece.',
+    'about_p3' => 'Nuestra atención es personalizada. Para mayor información acerca de nuestros productos u otros contáctenos. Att. Jorge Carrasco',
+    'delivery_heading' => 'Información de Entrega y Envío',
+    'delivery_text' => 'Una vez que se haya determinado qué producto es el más adecuado para el área en donde el cliente viva, el envío y la entrega de los productos se acordará con el cliente.',
+    'copyright' => 'Hecho con amor por',
+    'footer_customer_service' => 'Atención al Cliente',
+    'footer_privacy_policy' => 'Política de Privacidad',
+    'footer_return_policy' => 'Política de Devoluciones',
+
+    // home
+    'testimonials_heading' => 'Testimonios',
+    'blog_heading' => 'Blogs',
+    'other_products' => 'Otros Productos',
+    'swal_ok' => 'Aceptar',
+
+    // contact us page
+    'contact_us' => 'CONTÁCTENOS',
+    'get_in_touch' => 'Ponte En Contacto',
+    'leave_message' => 'Dejar Mensaje',
+    'first_name' => 'Nombre',
+    'last_name' => 'Apellido',
+    'email' => 'Correo Electrónico',
+    'subject' => 'Asunto',
+    'message' => 'Mensaje',
+    'send' => 'ENVIAR',
+    'sending' => 'Enviando...',
+    'form_error' => 'Algo salió mal. Por favor, inténtelo de nuevo.',
+
+    // blog details
+    'blog' => 'Bitácora',
+    'publish_date' => 'Fecha de Publicación',
+    'related_blogs' => 'Blogs Relacionados',
+
+    // product details
+    'product_details' => 'Detalles del producto',
+    'contact_us_whatsapp' => 'Contáctanos en WhatsApp',
+    'preview_pdf' => 'Vista previa PDF',
+    'product_video' => 'Video del Producto',
+    'product_description' => 'Detalles del producto',
+    'comments' => 'Comentarios',
+    'comments_yet' => 'Aún no hay comentarios. ¡Sé el primero en opinar sobre este producto!',
+    'customer_reviews' => 'Opiniones de los Clientes',
+    'leave_comment' => 'Deja un comentario',
+    'your_name' => 'Tu Nombre',
+    'your_email' => 'Tu Correo Electrónico',
+    'select_subject' => 'Seleccionar Asunto',
+    'choose_subject' => 'Elige un asunto',
+    'review' => 'Reseña',
+    'suggestion' => 'Sugerencia',
+    'price_enquiry' => 'Consulta de Precio',
+    'your_comment' => 'Tu Comentario',
+    'submit_comment' => 'Enviar Comentario',
+    'quality-quiz'  => 'Reseña de Calidad',
+    'how-would-you-rate-the-attention-of-our-representation' => '¿Cómo califica la atención de nuestro representante?',
+    'how-do-you-rate-the-quality-of-our-products' => '¿Cómo califica la calidad de nuestros productos?',
+    'would-you-recommend-our-products-and-services' => 'Recomendaria nuestros productos y servicios a otro?',
+    'submit_rating' => 'Enviar Calificación',
+    'thank_you' => '¡Gracias!',
+    'thank_you_feedback' => '¡Gracias por tus comentarios!',
+    'product_quality_review' => 'Reseña de calidad del producto',
+    'Submitting...' => 'Enviando...',
+    'Success!' => '¡Éxito!',
+    'Oops...' => 'Vaya...',
+    'Something went wrong Please try again!' => 'Algo salió mal. ¡Inténtalo de nuevo!',
+    'Submit Comment' => 'Enviar Comentario',
+    'Loading comments...' => 'Cargando comentarios...',
+    'comment_success' => 'Gracias por agregar un comentario.',
+
+    'load_more' => 'Cargar más',
+    'loading' => 'Cargando...',
+
+    // category page
+    'category' => 'Categoría',
+    'products_loading' => 'Cargando productos...',
+
+    // privacy policy
+    'privacy_policy' => 'Política de Privacidad',
+    'privacy_policy_title' => 'Nuestro Compromiso con tu Privacidad',
+    'privacy_introduction' => 'Introducción',
+    'privacy_introduction_content' => 'estamos comprometidos a proteger tu privacidad. Esta Política de Privacidad explica cómo recopilamos, utilizamos, divulgamos y protegemos tu información cuando visitas nuestro sitio web.',
+    'information_we_collect' => 'Información que Recopilamos',
+    'information_we_collect_content' => 'Podemos recopilar información sobre ti de diversas maneras:',
+    'personal_information' => 'Información personal como tu nombre, dirección de correo electrónico, número de teléfono, etc.',
+    'usage_data' => 'Datos de uso como tu dirección IP, tipo de navegador, páginas visitadas, etc.',
+    'cookies_data' => 'Datos de cookies y tecnologías de seguimiento.',
+    'how_we_use_info' => 'Cómo Utilizamos tu Información',
+    'how_we_use_info_content' => 'Utilizamos la información que recopilamos para proporcionar, mantener y mejorar nuestros servicios, para comunicarnos contigo y para desarrollar nuevos servicios.',
+    'data_protection' => 'Protección de Datos',
+    'data_protection_content' => 'Implementamos medidas técnicas y organizativas adecuadas para proteger tus datos personales contra el acceso no autorizado, la alteración o la destrucción.',
+    'third_party_disclosure' => 'Divulgación a Terceros',
+    'third_party_disclosure_content' => 'No vendemos, comercializamos ni transferimos tu información personal identificable a terceros, a menos que proporcionemos a los usuarios un aviso previo.',
+    'your_rights' => 'Tus Derechos',
+    'your_rights_content' => 'Tienes derecho a acceder, corregir o eliminar tus datos personales. También puedes oponerte o restringir ciertas actividades de procesamiento.',
+    'changes_to_policy' => 'Cambios en esta Política',
+    'changes_to_policy_content' => 'Podemos actualizar esta Política de Privacidad periódicamente. Te notificaremos cualquier cambio publicando la nueva Política de Privacidad en esta página.',
+    'privacy_contact_content' => 'Si tienes alguna pregunta sobre esta Política de Privacidad, por favor contáctanos:',
+
+
+    // Quiz
+    'quiz_page_1_ques' => 'Ingrese su código postal',
+    'quiz_page_1_btn' => 'Continuar',
+    'quiz_back' => 'Atrás',
+
+    'quiz_page_2_ques_1' => '¿El agua que usted consume en casa es filtrada, del grifo o la compra?',
+    'quiz_page_2_ques_1_ans_1' => 'Comprada',
+    'quiz_page_2_ques_1_ans_2' => 'Filtrada o del grifo',
+
+
+    'quiz_page_2_ques_2' => 'El agua que usted consume en casa presenta alguna de estas características:',
+    'quiz_page_2_ques_2_ans_1' => 'Mal sabor (Bad taste)',
+    'quiz_page_2_ques_2_ans_2' => 'Mal olor (Bad odor)',
+    'quiz_page_2_ques_2_ans_3' => 'Color turbio (Strange color)',
+
+    'quiz_page_3_ques_3' => 'Por favor, díganos la zona donde vive y su código postal.',
+    'quiz_page_3_ques_3_mess' => 'Si lo desea, también puede compartir su número de teléfono o correo electrónico para que nuestro equipo se comunique con usted y ofrecerle asistencia personalizada.',
+    'quiz_page_3_ans_place' => 'e.g. Miami, Downtown',
+    'quiz_page_3_ques_3_btn' => 'Obtener recomendación',
+    'quiz_page_3_ques_3_loading' => 'cargando...',
+
+    'quiz_page_4_title' => 'Gracias por completar nuestro quiz.',
+    'quiz_page_4_success_alert' => 'Basado en tus respuestas, hemos creado una recomendación especial para ti:',
+    'quiz_page_4_subtitle' => 'Basado en sus respuestas, hemos encontrado la mejor recomendación de acuerdo a la ciudad y área en donde vive. Nuestra recomendación está ampliamente calificada por usuarios como usted y estamos seguros que cubrirá sus necesidades a la perfección.',
+    'quiz_page_4_link_btn' => 'Vea nuestra recomendación aquí.',
+    'quiz_page_4_message' => 'Tus respuestas han sido guardadas, lo que nos permitirá ofrecerte recomendaciones aún más personalizadas en el futuro. ¡Mantente atento a actualizaciones y ofertas especiales!',
+
+    // Return Policy
+    'return_policy' => 'Política de Devoluciones',
+    'return_policy_title' => 'Nuestra Política de Devoluciones',
+    'return_introduction' => 'Introducción',
+    'return_introduction_content' => 'Queremos que esté completamente satisfecho con su compra. Si no está contento con su pedido, estamos aquí para ayudar con nuestra política de devoluciones sencilla.',
+    'return_eligibility' => 'Elegibilidad para Devoluciones',
+    'return_eligibility_content' => 'Para ser elegible para una devolución, su artículo debe cumplir con los siguientes criterios:',
+    'return_timeframe' => 'Los artículos deben devolverse dentro de los 30 días posteriores a la entrega',
+    'return_condition' => 'Los artículos deben estar sin usar y en las mismas condiciones en que se recibieron',
+    'original_packaging' => 'Los artículos deben estar en su embalaje original',
+    'non_returnable_items' => 'Artículos No Devolubles',
+    'non_returnable_items_content' => 'Ciertos artículos no son elegibles para devolución, incluyendo: tarjetas de regalo, productos de software descargables y artículos personalizados.',
+    'return_process' => 'Proceso de Devolución',
+    'return_process_content' => 'Para iniciar una devolución, siga estos pasos:',
+    'contact_customer_service' => 'Contacte a nuestro equipo de servicio al cliente para solicitar una devolución',
+    'package_item' => 'Empaque el artículo de forma segura en su embalaje original',
+    'ship_return' => 'Envíe la devolución a nuestro almacén',
+    'refund_process' => 'Proceso de Reembolso',
+    'refund_process_content' => 'Una vez que recibamos e inspeccionemos su devolución, procesaremos su reembolso. Los reembolsos se acreditarán a su método de pago original en un plazo de 7 a 10 días hábiles.',
+    'exchanges' => 'Cambios',
+    'exchanges_content' => 'Solo reemplazamos artículos si están defectuosos o dañados. Si necesita cambiar un artículo, por favor contacte a nuestro equipo de servicio al cliente.',
+    'shipping_costs' => 'Costos de Envío',
+    'shipping_costs_content' => 'Los clientes son responsables de los costos de envío de devolución a menos que la devolución se deba a un error nuestro.',
+    'return_contact_content' => 'Si tiene alguna pregunta sobre nuestra política de devoluciones, por favor contáctenos:',
+
+];
